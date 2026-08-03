@@ -1,0 +1,36 @@
+invoice_id,client,issue_date,due_date,amount,description
+INV-2025-0002,HHS Interoperability,2025-01-30,2025-03-16,13237.36,Software development services
+INV-2025-0003,NASA Systems Integration,2025-01-31,2025-03-02,43265.84,Compliance audit support
+INV-2025-0022,DHS IT Modernization,2025-02-21,2025-04-22,57031.56,IT modernization advisory
+INV-2025-0031,DoD Cyber Division,2025-02-22,2025-04-08,286183.73,Training and documentation
+INV-2025-0014,DOE Budget Analytics,2025-03-01,2025-05-30,13945.5,Software development services
+INV-2025-0010,NASA Systems Integration,2025-03-19,2025-06-17,197076.51,Program management support
+INV-2025-0027,DoS Digital Services,2025-03-27,2025-05-26,103259.24,Cloud migration services
+INV-2025-0017,DHS IT Modernization,2025-04-01,2025-05-16,286691.8,IT modernization advisory
+INV-2025-0016,DHS IT Modernization,2025-05-23,2025-08-21,44553.41,Data analytics platform support
+INV-2025-0018,DHS IT Modernization,2025-05-25,2025-06-24,103459.1,Network infrastructure review
+INV-2025-0024,SBA Grants Management,2025-06-09,2025-07-09,124967.39,Cybersecurity assessment
+INV-2025-0001,OPM HR Support,2025-06-15,2025-07-30,25029.18,Compliance audit support
+INV-2025-0011,Treasury FMS,2025-06-24,2025-08-23,31614.21,Training and documentation
+INV-2025-0023,USDA Data Platform,2025-06-27,2025-08-26,61535.35,Training and documentation
+INV-2025-0004,DOE Budget Analytics,2025-07-23,2025-08-22,54658.27,Cybersecurity assessment
+INV-2025-0020,VA Health Analytics,2025-07-23,2025-10-21,25005.96,Cloud migration services
+INV-2025-0034,NASA Systems Integration,2025-07-25,2025-08-24,35918.36,Training and documentation
+INV-2025-0021,DHS IT Modernization,2025-08-14,2025-09-28,202523.51,Network infrastructure review
+INV-2025-0033,DOE Budget Analytics,2025-09-02,2025-10-17,199084.97,Training and documentation
+INV-2025-0029,Treasury FMS,2025-09-10,2025-11-09,148960.36,Cloud migration services
+INV-2025-0007,Treasury FMS,2025-09-12,2025-12-11,96560.19,Cloud migration services
+INV-2025-0025,HHS Interoperability,2025-09-22,2025-10-22,259585.54,Systems integration consulting
+INV-2025-0005,NASA Systems Integration,2025-10-04,2025-11-03,30840.15,Compliance audit support
+INV-2025-0028,GSA Cloud Services,2025-11-10,2025-12-25,38600.59,Network infrastructure review
+INV-2025-0019,HHS Interoperability,2025-11-13,2025-12-13,389414.97,Software development services
+INV-2025-0006,NASA Systems Integration,2025-11-24,2026-01-08,24289.12,Cloud migration services
+INV-2025-0032,SBA Grants Management,2025-12-01,2026-01-30,58477.85,Cloud migration services
+INV-2025-0030,VA Health Analytics,2025-12-21,2026-02-19,143702.12,Cloud migration services
+INV-2025-0012,USDA Data Platform,2025-12-23,2026-01-22,322368.35,IT modernization advisory
+INV-2025-0013,DHS IT Modernization,2026-01-02,2026-04-02,84700.53,Compliance audit support
+INV-2025-0009,DHS IT Modernization,2026-01-09,2026-04-09,148017.48,Program management support
+INV-2025-0026,HHS Interoperability,2026-01-24,2026-03-25,136332.5,Program management support
+INV-2025-0008,USDA Data Platform,2026-02-11,2026-03-28,306373.22,Program management support
+INV-2025-0035,DHS IT Modernization,2026-02-17,2026-04-03,109587.03,Network infrastructure review
+INV-2025-0015,DOE Budget Analytics,2026-03-23,2026-06-21,14659.18,Network infrastructure review
